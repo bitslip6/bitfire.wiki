@@ -41,19 +41,14 @@ BiteFire blocking code details
 | 10103 | xss_block | javascript sandbox escape |
 | 10104 | xss_block | url and html encoded < |
 | 10105 | xss_block | href,src or action to non http reference |
-
 | 10200 | xss_block | html tag found |
 | 10300 | xss_block | unicode characters |
 | 10400 | xss_block | null character |
 | 10500 | xss_block | html entities |
-
-
 | 11001 | web_filter_enabled | xml comments |
 | 11001 | web_filter_enabled | xml comments |
-
 | 12001 | web_filter_enabled | .exe remote code execution  |
 | 12002 | web_filter_enabled | .com remote code execution  |
-
 | 13001 | web_filter_enabled | format string vulnerabilities %s, %d, etc  |
 
 
