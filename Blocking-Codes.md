@@ -50,5 +50,7 @@ BiteFire blocking code details
 | 12001 | web_filter_enabled | .exe remote code execution  |
 | 12002 | web_filter_enabled | .com remote code execution  |
 | 13001 | web_filter_enabled | format string vulnerabilities %s, %d, etc  |
+| 24001 | bot_whitelist | bot was not found on whitelist |
+| 24002 | bot_whitelist | bot was found on whitelist but from unauthorized network |
 
 
