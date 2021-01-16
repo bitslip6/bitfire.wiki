@@ -1,3 +1,17 @@
+### 1.1.6
+ * UI fixes
+ * unknown bot alerting now alerts a different code for unknown bot / known bot impersonation
+ * code 24002 - unknown bot
+ * code 24001 - whitelisted bot impersonation
+ * accept header monitoring added with no alerting / blocking. 
+    consider adding blocking for requests with missing headers when not in whitelist / browser required modes.
+ * support for block_file configuration. All blocks can be written to a file in config.ini.  to disable, set to false.
+
+### 1.1.5
+ * added /bitfire dashboard
+ * support for reporting / non-blocking mode
+ * elastic search bot monitor
+ * improved alert code mappings
 
 ### 1.0.5
  * performance improvements
