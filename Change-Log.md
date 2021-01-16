@@ -1,3 +1,7 @@
+### 1.1.7
+ * max of 10 IPs displayed on dashboard pie chart
+ * unknown bot version numbers are now shown as 'x'
+
 ### 1.1.6
  * UI fixes
  * unknown bot alerting now alerts a different code for unknown bot / known bot impersonation
