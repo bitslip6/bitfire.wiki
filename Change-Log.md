@@ -1,3 +1,6 @@
+### 1.1.8
+ * Added country flag for originating IP
+
 ### 1.1.7
  * max of 10 IPs displayed on dashboard pie chart
  * unknown bot version numbers are now shown as 'x'
