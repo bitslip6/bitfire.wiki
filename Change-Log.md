@@ -2,6 +2,14 @@
  * Added country flag for originating IP
  * In some cases whitelisted bots could be logged when requesting 404 pages.  This has been removed.
  * Minor performance improvements.
+ * Add support for "*" for bot whitelist source networks (* = from anywhere)
+ * updatekeys.sh now makes config.ini.php (config cache) and bitfire/cache web writable (owned by www-data)
+ * fix a bug when logging that did not save request schema
+ * when reporting on blocks BitFire now continues processing even after hitting a match in "report" mode
+ * add support for pulling source IP from any HTTP header
+ * add support for "Forwarded" header RFC 7239 (https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Forwarded)
+ * add http response code to logs
+ * fix total block number on by IP of dashboard
 
 ### 1.1.7
  * Kax of 10 IPs displayed on dashboard pie chart
