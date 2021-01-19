@@ -1,4 +1,7 @@
 ### 1.1.9
+ * minor fixes for some installs
+
+### 1.1.8
  * Added country flag for originating IP
  * In some cases whitelisted bots could be logged when requesting 404 pages.  This has been removed.
  * Minor performance improvements.
