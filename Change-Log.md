@@ -1,3 +1,7 @@
+### 1.2.3
+ * fix IP reporting on chart for IPv6 address ::1
+ * check_domain block code chart mapping normalization
+
 ### 1.2.2
  * version bump for release
 
