@@ -1,3 +1,6 @@
+### 1.2.2
+ * version bump for release
+
 ### 1.1.9
  * minor fixes for some installs
 
