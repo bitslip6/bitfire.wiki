@@ -10,6 +10,7 @@
  * add support for "Forwarded" header RFC 7239 (https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Forwarded)
  * add http response code to logs
  * fix total block number on by IP of dashboard
+ * require_full_browser now supports "report" mode, which will update counters but not block any requests
 
 ### 1.1.7
  * Kax of 10 IPs displayed on dashboard pie chart
