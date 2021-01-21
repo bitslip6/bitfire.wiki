@@ -1,3 +1,8 @@
+### 1.2.4
+ * reduce file and function length of several files for code climate
+ * reduce nesting of several functions for code climate
+ * change verified bot icon from blue check to blue shield check
+
 ### 1.2.3
  * fix IP reporting on chart for IPv6 address ::1
  * check_domain block code chart mapping normalization
