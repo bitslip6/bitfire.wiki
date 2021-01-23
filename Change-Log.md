@@ -2,6 +2,12 @@
  * reduce file and function length of several files for code climate
  * reduce nesting of several functions for code climate
  * change verified bot icon from blue check to blue shield check
+ * openssl_psuedo_random_bytes has been replaces with random_bytes
+ * whitelisted bots with http response code >= 300 now logged in alerts as code 31002
+ * prior to 1.2.4 some ipv6 whitelist networks were not checked correctly and 
+  could return not whitelisted for some whitelisted ips
+ * permissions for shared memory segments and semaphores not have group write permission.  Allowing shared access
+  with command line php for www-data group members.
 
 ### 1.2.3
  * fix IP reporting on chart for IPv6 address ::1
