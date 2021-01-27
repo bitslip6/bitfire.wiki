@@ -1,3 +1,8 @@
+### 1.2.5
+ * regex review for ReDOS, resolved 1 polynominal time regex.  All regex cleared of ReDOS
+ * improved PHP serialized object detection
+ * improved detection of html src="injection" type cross site scripting detection
+
 ### 1.2.4
  * reduce file and function length of several files for code climate
  * reduce nesting of several functions for code climate
