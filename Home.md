@@ -7,10 +7,13 @@ https://discord.gg/NS7xNvdQ
 ![bitfire dashboard](https://www.bitfire.co/bitfire-dashboard.jpeg)
 
 
-## Install: 
-* git clone, 
-* edit php.ini point auto_prepend_file to startup.php
+## Install Procedure: 
+* git clone, or composer require
+* edit php.ini point auto_prepend_file to bitfire/startup.php
 * restart php
+* edit config.ini and set desired options
+* updatekeys.sh will auto update your php.ini setting and config.ini settings for you.
+* review the config guide on this wiki
 
 
 Example install via composer or github into /opt/bitfire:
@@ -34,11 +37,14 @@ add BitFire support to /etc/php/7.2/fpm/php.ini (y/n)? y
 
 ## Recommended configuration:
 BitFire ships with sensible defaults and is disabled until enabled in the config.ini file.  All BitFire 
-configuration is in the config.ini file in the BitFire directory.
-on/off settings are enabled/disabled via true/false, text should be "quoted"
+configuration is in the config.ini file in the bitfire directory.
+settings bay be "block", "report" or false.  "block" will stop the traffic and log it, "report" will allow the traffic and log it to another file.
 
-### To begin inspecting traffic set *bitfire_enabled = true* in the config.ini
+By default all blocks are stored at /tmp/bitfire.block.json, all alerts (reports) are stored in /tmp/bitfire.
 
+### To begin inspecting traffic set *bitfire_enabled = true* in the bitfire/config.ini
+
+TL;DR configuration
 ### blocking settings
 Setting | Effect | recommended setting
 ------------ | ------------- | -------------
