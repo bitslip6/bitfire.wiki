@@ -36,13 +36,14 @@ Most spam / security compromises happen from bots.  Programs hacking programs.  
  * To add a bot to the whitelist, take a unique part of the user-agent (like "curl", "wget", "googlebot", etc) and add it to the list of whitelist in config.ini.  The value of the entry can be a regular expression matching the allowed source IP addresses, a regular expression matching the reverse domain lookup, or an [AS number](https://www.ripe.net/manage-ips-and-asns/as-numbers) (prefixed with AS).  Here are some examples:
 
 ```ini
-; allow curl from all local networks
-botwhitelist[curl] = "192.168.*,10.*,127.0.0.1"
+; allow 'curl' from all local networks
+botwhitelist[curl] = "192.168.*, 10.*, 127.0.0.1"
 
-; allow custom agent from customeagent.com
+; allow 'custom agent' from mycustomagent.com
 botwhitelist[custom agent] = "mycustomagent.com"
 
-;
+; allow 'some agent' from AS12312
+botwhitelist[some agent] = "AS12312"
 ```
 
 When enabling bot filtering, some services like, seochecker.pro, neilpatiel.com, accunetix.com, etc will not be able to connect to your web site.  To easily add access for them, go to your dashboard and click on "bots" in the navigation.  Then click "generate new link".  A new link with an access token will be created. Copy and paste the created into your tool giving the remote system access.
