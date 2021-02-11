@@ -4,6 +4,7 @@
 ![date](https://img.shields.io/date/1613064422)
  * refactor some array types into objects to decrease memory usage
  * minor fixes for several corner cases
+ * allow whitelisting endpoint url's for remote access
  
 
 ### 1.2.5
