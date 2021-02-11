@@ -1,9 +1,23 @@
+### 1.2.6 ![release](https://img.shields.io/badge/status-ok-green)
+![release](https://img.shields.io/badge/release-1.2.6-green)
+![date](https://img.shields.io/date/1613064422)
+ * refactor some array types into objects to decrease memory usage
+ * minor fixes for several corner cases
+ 
+
 ### 1.2.5
+![release](https://img.shields.io/badge/status-out+of+date-orange)
+![release](https://img.shields.io/badge/release-1.2.5-green)
+![date](https://img.shields.io/date/1612398422)
  * regex review for ReDOS, resolved 1 polynominal time regex.  All regex cleared of ReDOS
  * improved PHP serialized object detection
  * improved detection of html src="injection" type cross site scripting detection
 
+
 ### 1.2.4
+![release](https://img.shields.io/badge/status-out+of+date-orange)
+![release](https://img.shields.io/badge/release-1.2.4-green)
+![date](https://img.shields.io/date/1612225622)
  * reduce file and function length of several files for code climate
  * reduce nesting of several functions for code climate
  * change verified bot icon from blue check to blue shield check
@@ -14,7 +28,12 @@
  * permissions for shared memory segments and semaphores not have group write permission.  Allowing shared access
   with command line php for www-data group members.
 
+
 ### 1.2.3
+![release](https://img.shields.io/badge/status-out+of+date-orange)
+![release](https://img.shields.io/badge/release-1.2.3-green)
+![date](https://img.shields.io/date/1611793622)
+ * reduce file and function length of several files 
  * fix IP reporting on chart for IPv6 address ::1
  * check_domain block code chart mapping normalization
  * add request detail to dashboard
