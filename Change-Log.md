@@ -1,4 +1,5 @@
-### 1.2.6 ![release](https://img.shields.io/badge/status-ok-green)
+### 1.2.6 
+![release](https://img.shields.io/badge/status-ok-green)
 ![release](https://img.shields.io/badge/release-1.2.6-green)
 ![date](https://img.shields.io/date/1613064422)
  * refactor some array types into objects to decrease memory usage
