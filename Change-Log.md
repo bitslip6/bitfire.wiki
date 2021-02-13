@@ -1,3 +1,11 @@
+### 1.2.7
+![release](https://img.shields.io/badge/status-ok-green)
+![release](https://img.shields.io/badge/release-1.2.6-green)
+![date](https://img.shields.io/date/1613064422)
+ * add support for toggling configuration
+ * performance improvements for corner cases
+
+
 ### 1.2.6 
 ![release](https://img.shields.io/badge/status-ok-green)
 ![release](https://img.shields.io/badge/release-1.2.6-green)
@@ -5,6 +13,7 @@
  * refactor some array types into objects to decrease memory usage
  * minor fixes for several corner cases
  * allow whitelisting endpoint url's for remote access
+
  
 
 ### 1.2.5
