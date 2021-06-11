@@ -2,7 +2,7 @@
 ![release](https://img.shields.io/badge/status-ok-green)
 ![release](https://img.shields.io/badge/release-1.4.3-green)
 ![date](https://img.shields.io/date/1623434008)
- * 278 commits working across 10 clients
+ * 278 commits working with 10 PRO clients
  * major rewrite for WordPress support
  * major improvements in bot detection
  * bot detection support for sites with no cookie support (requires shared memory support)
