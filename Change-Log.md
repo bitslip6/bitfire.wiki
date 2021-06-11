@@ -1,3 +1,28 @@
+### 1.4.3
+![release](https://img.shields.io/badge/status-ok-green)
+![release](https://img.shields.io/badge/release-1.4.3-green)
+![date](https://img.shields.io/date/1623434008)
+ * major rewrite for WordPress support
+ * major improvements in bot detection
+ * bot detection support for sites with no cookie support (requires shared memory support)
+ * allow IP block default to true
+ * auto system configuration now enabled by default
+ * improved support for alerting
+ * UI redesign and display improvements
+ * improved log filtering for passwords
+ * moved log files to cache directory
+ * added support for cache busting for aggressive web caches (looking at you wpengine!)
+ * added support for header debug output
+ * improved http request support (now supports php curl)
+ * support for word press plugin validation
+ * support for setting dashboard password on first login
+ * improved shared memory support
+ * added support for filtering cookies
+ * begin moving old test suite over to new code base
+ * SMS multi factor authentication for PRO version
+ * improved whois support for bot detection
+ * major support for WordPress added
+
 ### 1.2.6
 ![release](https://img.shields.io/badge/status-dev-orange)
 ![release](https://img.shields.io/badge/release-1.2.6-orange)
