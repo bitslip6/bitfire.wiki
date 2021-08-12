@@ -1,9 +1,11 @@
-you can now use our install program to auto install and configure BitFire on your web server.
+Use our install program to auto install and configure BitFire on your web server.
 
 Copy and paste this script to your webserver in a file names "waf_install.php"  then visit 
 your website /waf_install.php
 
+
 You can download this script here: [BitFire install script](https://bitfire.co/waf_install.php.txt)
+
 If you prefer use the raw source here: [BitFire install script source](https://github.com/bitslip6/bitfire/wiki/install_source)
 
 
