@@ -76,7 +76,7 @@ rr_5m | maximum 5 minute request rate before block, 0 to disable | 0
 ### system settings
 Setting | Effect | recommended setting
 ------------ | ------------- | -------------
-cache_type | in memory cache type, recommend shm or apcu | shm
+cache_type | in memory cache type, recommend shm or apcu | shmop
 user_tracking_param | unique name of internal parameter to identify internal requests | unique
 user_tracking_cookie | unique name of cookie for tracking browser legitimacy | unique
 encryption_key | a unique key used to encrypt cookies | unique
