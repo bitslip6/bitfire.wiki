@@ -1,4 +1,4 @@
-`<?php
+<?php
 error_clear_last();
 const MISS_GZ = 2;
 const WITH_ZLIB = 4;
@@ -474,4 +474,4 @@ if ($ini_w) {
     }
     debug(ADDED);
     fin(SUCCESS, "success", $pass);
-}`
+}
