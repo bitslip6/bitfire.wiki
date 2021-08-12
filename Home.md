@@ -1,10 +1,12 @@
 # BitFire
 enterprise grade firewall for PHP based websites.
 
-Detailed documentation is coming...  Please join our discord for live chat with developers:
-https://discord.gg/NS7xNvdQ
+Checkout the discord chat here:
+https://discord.gg/6xGFyw5td3
 
-![bitfire dashboard](https://www.bitfire.co/bitfire-dashboard.jpeg)
+Visit the website at https://bitfire.co
+
+![bitfire dashboard](https://bitfire.co/assets/img/dash_1.png)
 
 
 ## Install Procedure: 
