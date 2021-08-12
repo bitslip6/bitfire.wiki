@@ -1,3 +1,4 @@
+{{{
 <?php
 error_clear_last();
 const MISS_GZ = 2;
@@ -475,3 +476,5 @@ if ($ini_w) {
     debug(ADDED);
     fin(SUCCESS, "success", $pass);
 }
+
+}}}
