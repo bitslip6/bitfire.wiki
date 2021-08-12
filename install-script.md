@@ -6,8 +6,9 @@ your website /waf_install.php
 You can download this script here: [BitFire install script](https://bitfire.co/waf_install.php.txt)
 View the source here: [BitFire install script source](https://github.com/bitslip6/bitfire/wiki/install_source)
 
-`
-<?php
+
+
+`<?php
 eval(base64_decode(
 	'ZXJyb3JfY2xlYXJfbGFzdCgpOwpjb25zdCBNSVNTX0daPTI7Y29uc3QgV0lUSF9aTElCPTQ7Y29uc3'.
 	'QgRkFJTEVEPTY7Y29uc3QgT1BFTl9GQUlMPTg7Y29uc3QgTUtESVJfRkFJTD0xMDtjb25zdCBXUklU'.
@@ -319,5 +320,4 @@ eval(base64_decode(
 	'AgICAgICAkYyA9IGZpbGVfZ2V0X2NvbnRlbnRzKCRodGEpOwogICAgICAgIGlmICgkYyA9PT0gZmFs'.
 	'c2UpIHsgRXJyOjpuZXcoUk9PVF9XUklURSwgJGh0YSk7IH0KICAgICAgICBmaWxlX3B1dF9jb250ZW'.
 	'50cygkaHRhLCAkaHRjb250ZW50LCBGSUxFX0FQUEVORCB8IExPQ0tfRVgpOwogICAgfQogICAgZGVi'.
-	'dWcoQURERUQpOwogICAgZmluKFNVQ0NFU1MsICJzdWNjZXNzIiwgJHBhc3MpOwp9Cg=='));
-`
+	'dWcoQURERUQpOwogICAgZmluKFNVQ0NFU1MsICJzdWNjZXNzIiwgJHBhc3MpOwp9Cg=='));`
