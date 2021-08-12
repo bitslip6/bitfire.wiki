@@ -10,11 +10,10 @@ Visit the website at https://bitfire.co
 
 
 ## Install Procedure: 
-* git clone, or composer require
+* git clone, composer require or [install script](https://github.com/bitslip6/bitfire/wiki/install-script)
 * edit php.ini point auto_prepend_file to bitfire/startup.php
 * restart php
 * edit config.ini and set desired options
-* updatekeys.sh will auto update your php.ini setting and config.ini settings for you.
 * review the config guide on this wiki
 
 
