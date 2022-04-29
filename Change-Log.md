@@ -1,6 +1,50 @@
-### 1.4.3
+### 1.8.0
 ![release](https://img.shields.io/badge/status-ok-green)
-![release](https://img.shields.io/badge/release-1.4.3-green)
+![release](https://img.shields.io/badge/release-1.8.0-green)
+![date](https://img.shields.io/date/1651255000)
+
+* support for WordPress
+* added headless chrome to bad user agents
+
+* added the following additional whitelist robot user-agents and networks:
+ 1. * google-mobile, google-ads, google-read-aloud, feedfetcher-google, mediapartners-google, google-sites, google-lighthouse, stackdriver
+1.  * bingpreview
+1.  * proximic
+1.  * seekport, xovibot, neevabot, mj12bot
+1.  * cloudflair
+1.  * petalbot, yisouspider, ceznambot
+1.  * wordpress, photon
+1.  * wikipedia
+1.  * medium.com
+1.  * bitly
+1.  * amazon
+1.  * paloaltonetwork
+1.  * dataprovider.com
+1.  * moz.com, semrush, admantx, seostar
+1.  * addthis.com
+1.  * site24x7
+1.  * cron-job
+1.  * mxtoolbox, adscanner, adsbot, hubspot, mediatoolkit, linkpadbot, telegram, outbrain
+
++ clean up default list of alerts/blocks/errors/exceptions
++ add install.log
++ improved WordPress file hashing
++ added support for WordPress async hashing 
++ improved file recursion for hashing
++ fix for block file permissions (0644)
++ don't check the rate limit for whitelist bots
++ never add whitelist bots to the IP block list
++ fixed an issue that could prevent bot whitelist failures to add IP Block
++ fixed an issue that could prevent dashboard access when the firewall was disabled
++ added new settings configuration page
+
+
+
+
+
+### 1.4.3
+![release](https://img.shields.io/badge/status-ok-orange)
+![release](https://img.shields.io/badge/release-1.4.3-orange)
 ![date](https://img.shields.io/date/1623434008)
  * 278 commits working with 10 PRO clients
  * major rewrite for WordPress support
